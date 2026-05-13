@@ -5,21 +5,14 @@ import Card from "../components/Card.astro";
 const { user } = Astro.locals;
 ---
 
-<Layout title="Welcome to Astro.">
-    <main>
-        {
-            user ? (
-                <div>
-                    <p>{JSON.stringify(user)}</p>
-                    <form method="post" action="/api/logout">
-                        <button>Sign out</button>
-                    </form>
-                </div>
-            ) : (
-                <div>
-                    <a href="/login">Login</a>
-                </div>
-            )
-        }
-    </main>
-</Layout>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<title>Astro Cloudflare Pages</title>
+	</head>
+	<body>
+		<h1>Welcome to Astro + Cloudflare Pages</h1>
+		<p>This is a test page to verify the local development setup.</p>
+	</body>
+</html>
